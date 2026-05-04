@@ -1,0 +1,11 @@
+Zusammenfassung der Jahresauswertung
+Szenario: 2x_bat
+Zeitraum: 14.04.2025 00:00 bis 14.04.2026 23:50
+Einheit der Energiewerte: kWh
+
+Gesamterzeugung: 72.536,88
+Gesamtverbrauch: 21.056,97
+Öffentlicher Netzbezug: 3.604,88
+Batterieladung: 6.394,07
+Batterieentladung: 5.986,43
+Autarkiegrad: 82,88 %

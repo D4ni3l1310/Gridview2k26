@@ -1,0 +1,4 @@
+Szenario,Szenario Anzeige,Quelle,Gesamtverbrauch [kWh],Gesamterzeugung [kWh],Öffentlicher Netzbezug [kWh],Batterieladung [kWh],Batterieabgabe [kWh],Autarkiegrad [-],Differenz zu Basis [kWh],Vermiedener Netzbezug ggü. Basis [kWh],Netzbezugsreduktion ggü. Basis [%]
+no_bat,ohne Batteriespeicher,outputs\no_bat\results.csv,3222.0041613333333,9827.946533333332,1197.9160860506245,0.0,0.0,0.6282077781194108,0.0,-0.0,-0.0
+base_case,Standardspeicher,outputs\base_case\results.csv,3222.0041613333333,9827.946533333332,399.84322555312053,981.3269909581425,919.5927360926667,0.8759023249095814,-798.0728604975039,798.0728604975039,66.62176673231325
+2x_bat,doppelte Speicherkapazität,outputs\2x_bat\results.csv,3222.0041613333333,9850.412358333333,380.2706278434293,1041.4433801876994,946.7035163087332,0.8819769904685457,-817.6454582071951,817.6454582071951,68.25565394174372

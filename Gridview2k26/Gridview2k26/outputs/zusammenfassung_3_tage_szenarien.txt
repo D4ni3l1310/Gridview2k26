@@ -1,0 +1,95 @@
+Zusammenfassung des 3-Tage-Detailzeitraums aller Szenarien
+Einheit der Energiewerte: kWh
+
+Szenario: no_bat
+Zeitraum: 20.03.2026 bis 22.03.2026
+  Gesamterzeugung (3 Tage): 584,72
+  Gesamtverbrauch (3 Tage): 174,86
+  Öffentlicher Netzbezug (3 Tage): 83,82
+  Batterieladung (3 Tage): 0,00
+  Batterieentladung (3 Tage): 0,00
+  Autarkiegrad (3 Tage): 52,07 %
+  Einzeltage:
+    20.03.2026
+      Erzeugung: 228,13
+      Verbrauch: 56,97
+      Öffentlicher Netzbezug: 27,94
+      Batterieladung: 0,00
+      Batterieentladung: 0,00
+      Autarkiegrad: 50,95 %
+    21.03.2026
+      Erzeugung: 176,19
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 30,04
+      Batterieladung: 0,00
+      Batterieentladung: 0,00
+      Autarkiegrad: 49,03 %
+    22.03.2026
+      Erzeugung: 180,40
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 25,83
+      Batterieladung: 0,00
+      Batterieentladung: 0,00
+      Autarkiegrad: 56,17 %
+
+Szenario: base_case
+Zeitraum: 20.03.2026 bis 22.03.2026
+  Gesamterzeugung (3 Tage): 584,72
+  Gesamtverbrauch (3 Tage): 174,86
+  Öffentlicher Netzbezug (3 Tage): 31,16
+  Batterieladung (3 Tage): 57,93
+  Batterieentladung (3 Tage): 54,27
+  Autarkiegrad (3 Tage): 82,18 %
+  Einzeltage:
+    20.03.2026
+      Erzeugung: 228,13
+      Verbrauch: 56,97
+      Öffentlicher Netzbezug: 9,69
+      Batterieladung: 19,26
+      Batterieentladung: 18,41
+      Autarkiegrad: 83,00 %
+    21.03.2026
+      Erzeugung: 176,19
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 11,43
+      Batterieladung: 19,75
+      Batterieentladung: 18,90
+      Autarkiegrad: 80,61 %
+    22.03.2026
+      Erzeugung: 180,40
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 10,04
+      Batterieladung: 18,92
+      Batterieentladung: 16,96
+      Autarkiegrad: 82,97 %
+
+Szenario: 2x_bat
+Zeitraum: 20.03.2026 bis 22.03.2026
+  Gesamterzeugung (3 Tage): 584,72
+  Gesamtverbrauch (3 Tage): 174,86
+  Öffentlicher Netzbezug (3 Tage): 31,16
+  Batterieladung (3 Tage): 57,93
+  Batterieentladung (3 Tage): 54,27
+  Autarkiegrad (3 Tage): 82,18 %
+  Einzeltage:
+    20.03.2026
+      Erzeugung: 228,13
+      Verbrauch: 56,97
+      Öffentlicher Netzbezug: 9,69
+      Batterieladung: 19,26
+      Batterieentladung: 18,41
+      Autarkiegrad: 83,00 %
+    21.03.2026
+      Erzeugung: 176,19
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 11,43
+      Batterieladung: 19,75
+      Batterieentladung: 18,90
+      Autarkiegrad: 80,61 %
+    22.03.2026
+      Erzeugung: 180,40
+      Verbrauch: 58,94
+      Öffentlicher Netzbezug: 10,04
+      Batterieladung: 18,92
+      Batterieentladung: 16,96
+      Autarkiegrad: 82,97 %

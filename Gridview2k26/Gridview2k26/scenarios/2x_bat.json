@@ -1,0 +1,290 @@
+{
+  "households": [
+    {
+  "id": "H1",
+  "node_id": "N1",
+  "weekday_profile": 7,
+  "weekend_profile": 7,
+  "battery": {
+    "capacity_kwh": 24.0,
+    "soc_kwh": 12.0,
+    "max_charge_kw": 12.0,
+    "max_discharge_kw": 12.0
+  },
+  "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 12.0,
+      "performance_ratio": 0.80,
+      "irradiance_key": "cglo"
+    },
+    {
+  "type": "WIND",
+  "name": "ANTARIS 5.5 kW",
+  "installed_power_kw": 6.0,
+  "wind_speed_key": "ffam",
+  "cut_in_ms": 2.0,
+  "rated_speed_ms": 12.0,
+  "cut_out_ms": 25.0,
+  "power_curve_points": [
+    [2.0, 0.03],
+    [3.0, 0.08],
+    [4.0, 0.25],
+    [5.0, 0.50],
+    [6.0, 0.85],
+    [7.0, 1.30],
+    [8.0, 1.95],
+    [9.0, 2.80],
+    [10.0, 3.80],
+    [11.0, 5.00],
+    [12.0, 6.00],
+    [15.0, 6.00]
+  ]
+}
+  ]
+},
+{
+  "id": "H2",
+  "node_id": "N3",
+  "weekday_profile": 1,
+  "weekend_profile": 1,
+    "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 8.0,
+      "performance_ratio": 0.8,
+      "irradiance_key": "cglo"
+    }
+    
+  ]
+},
+{
+  "id": "H3",
+  "node_id": "N4",
+  "weekday_profile": 4,
+  "weekend_profile": 4,
+  "battery": {
+    "capacity_kwh": 16.0,
+    "soc_kwh": 8.0,
+    "max_charge_kw": 8.0,
+    "max_discharge_kw": 4.0
+  },
+    "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 9.0,
+      "performance_ratio": 0.8,
+      "irradiance_key": "cglo"
+    }
+    
+  ]
+},
+{
+  "id": "H4",
+  "node_id": "N5",
+  "weekday_profile": 2,
+  "weekend_profile": 2
+},
+{
+  "id": "H5",
+  "node_id": "N6",
+  "weekday_profile": 6,
+  "weekend_profile": 6,
+  "battery": {
+    "capacity_kwh": 20.0,
+    "soc_kwh": 10.0,
+    "max_charge_kw": 10.0,
+    "max_discharge_kw": 10.0
+  },
+    "generators": [
+    {
+  "type": "WIND",
+  "name": "ANTARIS 5.5 kW",
+  "installed_power_kw": 6.0,
+  "wind_speed_key": "ffam",
+  "cut_in_ms": 2.0,
+  "rated_speed_ms": 12.0,
+  "cut_out_ms": 25.0,
+  "power_curve_points": [
+    [2.0, 0.03],
+    [3.0, 0.08],
+    [4.0, 0.25],
+    [5.0, 0.50],
+    [6.0, 0.85],
+    [7.0, 1.30],
+    [8.0, 1.95],
+    [9.0, 2.80],
+    [10.0, 3.80],
+    [11.0, 5.00],
+    [12.0, 6.00],
+    [15.0, 6.00]
+  ]
+}
+    
+  ]
+},
+{
+  "id": "H6",
+  "node_id": "N7",
+  "weekday_profile": 3,
+  "weekend_profile": 3,
+  "battery": {
+    "capacity_kwh": 24.0,
+    "soc_kwh": 12.0,
+    "max_charge_kw": 6.0,
+    "max_discharge_kw": 6.0
+  },
+    "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 15.0,
+      "performance_ratio": 0.8,
+      "irradiance_key": "cglo"
+    }
+    
+  ]
+},
+{
+  "id": "H7",
+  "node_id": "N9",
+  "weekday_profile": 9,
+  "weekend_profile": 9,
+  "battery": {
+    "capacity_kwh": 19,
+    "soc_kwh": 9.5,
+    "max_charge_kw": 9.5,
+    "max_discharge_kw": 9.5
+  },
+    "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 11.0,
+      "performance_ratio": 0.8,
+      "irradiance_key": "cglo"
+    },
+    {
+  "type": "WIND",
+  "name": "ANTARIS 5.5 kW",
+  "installed_power_kw": 6.0,
+  "wind_speed_key": "ffam",
+  "cut_in_ms": 2.0,
+  "rated_speed_ms": 12.0,
+  "cut_out_ms": 25.0,
+  "power_curve_points": [
+    [2.0, 0.03],
+    [3.0, 0.08],
+    [4.0, 0.25],
+    [5.0, 0.50],
+    [6.0, 0.85],
+    [7.0, 1.30],
+    [8.0, 1.95],
+    [9.0, 2.80],
+    [10.0, 3.80],
+    [11.0, 5.00],
+    [12.0, 6.00],
+    [15.0, 6.00]
+  ]
+}
+  ]
+},
+{
+  "id": "H8",
+  "node_id": "N10",
+  "weekday_profile": 8,
+  "weekend_profile": 8,
+  "battery": {
+    "capacity_kwh": 22.0,
+    "soc_kwh": 11,
+    "max_charge_kw": 11,
+    "max_discharge_kw": 11
+  },
+  "generators": [
+    {
+      "type": "PV",
+      "installed_power_kw": 13.0,
+      "performance_ratio": 0.80,
+      "irradiance_key": "cglo"
+    },
+    {
+  "type": "WIND",
+  "name": "ANTARIS 5.5 kW",
+  "installed_power_kw": 6.0,
+  "wind_speed_key": "ffam",
+  "cut_in_ms": 2.0,
+  "rated_speed_ms": 12.0,
+  "cut_out_ms": 25.0,
+  "power_curve_points": [
+    [2.0, 0.03],
+    [3.0, 0.08],
+    [4.0, 0.25],
+    [5.0, 0.50],
+    [6.0, 0.85],
+    [7.0, 1.30],
+    [8.0, 1.95],
+    [9.0, 2.80],
+    [10.0, 3.80],
+    [11.0, 5.00],
+    [12.0, 6.00],
+    [15.0, 6.00]
+  ]
+}
+  ]
+}
+  ],
+  "lines": [
+    {
+      "from_node": "N1",
+      "to_node": "N2",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N2",
+      "to_node": "N3",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N2",
+      "to_node": "N4",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N2",
+      "to_node": "N5",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N5",
+      "to_node": "N6",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N6",
+      "to_node": "N8",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N8",
+      "to_node": "N9",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N8",
+      "to_node": "N10",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+    ,{
+      "from_node": "N6",
+      "to_node": "N7",
+      "max_power_kw": 11,
+      "loss_factor": 0.0858
+    }
+  ]
+}

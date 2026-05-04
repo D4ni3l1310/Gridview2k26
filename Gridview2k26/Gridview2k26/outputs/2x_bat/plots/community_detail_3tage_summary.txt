@@ -1,0 +1,37 @@
+Zusammenfassung des Detailzeitraums
+Szenario: 2x_bat
+Zeitraum: 20.03.2026 bis 22.03.2026
+Einheit der Energiewerte: kWh
+
+Gesamt über den 3-Tage-Zeitraum:
+  Gesamterzeugung: 584,72
+  Gesamtverbrauch: 174,86
+  Öffentlicher Netzbezug: 31,16
+  Batterieladung: 57,93
+  Batterieentladung: 54,27
+  Autarkiegrad: 82,18 %
+
+Einzeltage:
+20.03.2026
+  Gesamterzeugung: 228,13
+  Gesamtverbrauch: 56,97
+  Öffentlicher Netzbezug: 9,69
+  Batterieladung: 19,26
+  Batterieentladung: 18,41
+  Autarkiegrad: 83,00 %
+
+21.03.2026
+  Gesamterzeugung: 176,19
+  Gesamtverbrauch: 58,94
+  Öffentlicher Netzbezug: 11,43
+  Batterieladung: 19,75
+  Batterieentladung: 18,90
+  Autarkiegrad: 80,61 %
+
+22.03.2026
+  Gesamterzeugung: 180,40
+  Gesamtverbrauch: 58,94
+  Öffentlicher Netzbezug: 10,04
+  Batterieladung: 18,92
+  Batterieentladung: 16,96
+  Autarkiegrad: 82,97 %
